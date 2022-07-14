@@ -1,4 +1,4 @@
-store = {
+``store = {
     session: {},
     noteBowls: { 
         noteBowlId: {
@@ -8,6 +8,6 @@ store = {
         optionalOrderedList: []
     }
 }
-
+``
 
 * All Notes without a NoteBowl will default to user's Main NoteBowl
