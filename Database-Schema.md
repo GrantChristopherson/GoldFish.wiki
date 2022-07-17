@@ -1,1 +1,1 @@
-![Screen Shot 2022-07-15 at 10 26 05 AM](https://user-images.githubusercontent.com/95774634/179298182-04f0f264-47fd-4709-bade-5d1b32d5f9b9.png)
+![Screen Shot 2022-07-17 at 4 02 23 PM](https://user-images.githubusercontent.com/95774634/179428298-b2595d00-c215-425d-b8d6-0a5cfcc1db36.png)
