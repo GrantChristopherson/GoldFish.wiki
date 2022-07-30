@@ -4,12 +4,12 @@ store = {
     noteBowls: { 
         noteBowlId: {
             ...noteBowlData,
-            notes: {...normalizedNotes}
+            notes: {
+                ...normalizedNotesData
+                },
+                notesList: []
         },
-        optionalOrderedList: []
+        list: []
     }
 }
 ```
-
-
-* All Notes without a NoteBowl will default to user's Main NoteBowl
